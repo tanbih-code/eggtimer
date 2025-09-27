@@ -1,0 +1,90 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f7f7f7;
+}
+
+.timer-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    color: #388e3c; 
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#duration, #startStopBtn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#duration {
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+#display {
+    font-size: 4em;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0;
+}
+
+.egg-visual {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+
+    animation: bounce 0.8s infinite alternate; 
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); } /* Sedikit naik */
+    100% { transform: translateY(0); }
+}
+
+#startStopBtn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+#startStopBtn:hover {
+    background-color: #45a049;
+}
+
+#completionMessage {
+    font-size: 1.2em;
+    color: #d32f2f; 
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.hidden {
+    display: none;
+}
